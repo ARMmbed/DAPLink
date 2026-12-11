@@ -67,7 +67,8 @@ parser.add_argument('--release-folder', type=str, default='firmware', help='Dire
 parser.add_argument('--supported', dest='supported', action='store_true', help='Generate the images with official identifiers')
 parser.add_argument('--test', dest='test', action='store_true', help='Add test binaries to release')
 parser.add_argument('--toolchain', '-t', type=str, help='Toolchain (default: make_gcc_arm)')
-parser.add_argument('--generator', '-g', type=str, help='CMake Toolchain Generator (default: make)')
+parser.add_argument('--generator', '-g', type=str, default='make',
+                    help='CMake Toolchain Generator (default: make)')
 parser.add_argument('--clean', dest='clean', action='store_true', help='Rebuild or delete build folder before compile')
 parser.add_argument('--ignore-failures', dest='ignore_failures', action='store_true', help='Continue build even in case of failures')
 parser.add_argument('--parallel', dest='parallel', action='store_true', help='Build with multiple compilations in parallel')
